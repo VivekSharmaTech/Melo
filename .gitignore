@@ -1,0 +1,46 @@
+# Gradle
+.gradle/
+build/
+/app/build/
+
+# Local configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.sdk/
+tooling/
+.tools/
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.so
+*.jar
+*.class
+*.dex
+*.oat
+*.odex
+*.art
+*.vdex
+
+# Generated
+generated/
+out/
+release/
+captures/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Kotlin
+*.kt.metadata
+
+# Misc
+*.log
+*.tmp

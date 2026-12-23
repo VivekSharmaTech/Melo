@@ -1,0 +1,4 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="22%" android:insetRight="22%"
+    android:insetTop="30%" android:insetBottom="34%"
+    android:drawable="@drawable/melo_mark" />

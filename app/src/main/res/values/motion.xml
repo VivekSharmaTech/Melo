@@ -1,0 +1,13 @@
+<resources>
+    <string name="melo_glint" translatable="false">M265 303 Q271 280 278 303 C290 358 299 368 350 379 Q368 385 350 392 C299 402 290 412 278 466 Q271 486 264 466 C253 412 243 402 192 392 Q173 385 192 379 C243 368 253 358 265 303 Z</string>
+    <string name="melo_ink" translatable="false">M61 923 L176 625 C226 502 317 433 418 433 C521 433 574 514 539 635 C594 517 684 433 797 433 C925 433 958 548 894 679 C934 635 975 618 1011 618 C1101 618 1173 693 1173 791 C1173 905 1079 974 946 974 C855 974 766 929 728 874 C683 809 713 735 734 672 C757 600 718 594 688 618 C667 636 649 684 622 744 L572 851 C540 921 498 952 440 952 C370 952 338 898 368 809 L408 670 C429 599 389 599 362 618 C335 638 320 691 290 759 L228 918 Q218 950 188 950 L79 950 Q50 950 61 923 Z M1044 790 A40 40 0 1 0 964 790 A40 40 0 1 0 1044 790 Z</string>
+    <style name="MeloLaunch" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowSplashScreenBackground">#121019</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/launch_blank</item>
+        <item name="android:windowBackground">#121019</item>
+    </style>
+    <style name="MeloSheet" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/melo_sheet_in</item>
+        <item name="android:windowExitAnimation">@anim/melo_sheet_out</item>
+    </style>
+</resources>
